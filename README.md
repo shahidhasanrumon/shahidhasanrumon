@@ -1,53 +1,85 @@
-[<img src='https://raw.githubusercontent.com/rumon3-1416/rumon3-1416/refs/heads/main/Screenshot%20(412).png'>](https://github.com/rumon3-1416/)
-
-## Hi, I'm Shahid Hasan Rumon | Frontend Developer
-
-<p>
-👑 I am Web Developer <br> 
-🖊️ I love Programming </p>
-
-## 🚀 About Me
-
-I am a passionate Web Developer with expertise in HTML, CSS, JavaScript, Tailwind CSS, React.js, Next.js, Node.js, Express.js, and MongoDB. While I specialize in frontend development, I also have a solid foundation in backend technologies. I enjoy building interactive and user-friendly web applications.
-
-- 🎯 Exploring Next.js & Redux Toolkit
-- 🔧 Currently working on an Education Platform Website
-- 🏗️ Building cool React.js projects
-- 💡 Learning Backend Development
-
----
-
-### 🛠 Tech Stack
-
-#### 🌐 Frontend
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-#### 💻 Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-#### 🔧 Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=rumon3-1416&theme=radical&v" alt="GitHub Streak" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=rumon3-1416&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rumon3-1416&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
-### 🔗 Connect with Me
-
-[![X (Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/rumon3_1416) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rumon3-1416) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Rumon314)<br> 📧 Email : [shrumon.dev@gmail.com](mailto:shrumon.dev@gmail.com)  
-📱 Phone : +8801581034403
-
----
+ [<img src="https://raw.githubusercontent.com/shahidhasanrumon/shahidhasanrumon/refs/heads/main/Screenshot%20(412).png" alt="Shahid Hasan Rumon - GitHub Profile" width="100%">](https://github.com/shahidhasanrumon/)
+ 
+ # Hi, I'm Shahid Hasan Rumon 👋
+ 
+ ### Frontend Developer | React.js · Next.js · TypeScript
+ 
+ I'm a Frontend Developer with 1+ year of professional experience building modern, responsive, and user-friendly web applications.
+ 
+ I enjoy creating clean interfaces, reusable components, and maintainable frontend architectures while continuously improving my development skills.
+ 
+ - Currently working as a Frontend Developer at BlackDevs.
+ - Experienced in building production web applications with React.js and Next.js.
+ - Interested in clean architecture, reusable components, and frontend performance.
+ - Continuously strengthening my backend development knowledge.
+ - Open to full-time Frontend Developer opportunities.
+ 
+ ---
+ 
+ ## Tech Stack
+ 
+ ### Frontend Development
+ 
+ ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+ ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+ ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+ ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+ ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+ ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+ ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+ 
+ ### State Management & Data Integration
+ 
+ ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+ ![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+ ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge)
+ 
+ ### Tools & Development
+ 
+ ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+ ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+ ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+ ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+ ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
+ 
+ ---
+ 
+ ## What I Work On
+ 
+ - Building modern web applications with React.js and Next.js.
+ - Developing responsive interfaces and reusable component systems.
+ - Managing application state and integrating REST APIs.
+ - Implementing real-time functionality using WebSockets.
+ - Developing dashboards, role-based interfaces, and complex application workflows.
+ - Improving frontend architecture, performance, and maintainability.
+ 
+ ---
+ 
+ ## GitHub Statistics
+ 
+ <p align="left">
+   <img src="https://github-readme-stats.vercel.app/api?username=shahidhasanrumon&show_icons=true&theme=radical" alt="GitHub Statistics" />
+   <br/>
+   <img src="https://github-readme-streak-stats.herokuapp.com?user=shahidhasanrumon&theme=radical" alt="GitHub Contribution Streak" />
+   <br/>
+   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidhasanrumon&layout=compact&theme=radical" alt="Most Used Languages" />
+ </p>
+ 
+ ---
+ 
+ ## Connect With Me
+ 
+ I'm always open to connecting with developers, recruiters, and teams working on interesting products.
+ 
+ [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.shahidhasanrumon.me)
+ [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahidhasanrumon)
+ [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahidhasanrumon)
+ [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shahidhasanrumon)
+ 
+ **Email:** [shahidhasanrumon2@gmail.com](mailto:shahidhasanrumon2@gmail.com)
+ 
+ ---
+ 
+ <p align="center">
+   <i>Building, learning, and improving one project at a time.</i>
+ </p>

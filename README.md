@@ -1,4 +1,4 @@
- [<img src="https://raw.githubusercontent.com/shahidhasanrumon/shahidhasanrumon/refs/heads/main/Screenshot%20(412).png" alt="Shahid Hasan Rumon - GitHub Profile" width="100%">](https://github.com/shahidhasanrumon/)
+ [<img src="https://raw.githubusercontent.com/shahidhasanrumon/shahidhasanrumon/refs/heads/main/github_cover.png" alt="Shahid Hasan Rumon - GitHub Profile" width="100%">](https://github.com/shahidhasanrumon/)
  
  # Hi, I'm Shahid Hasan Rumon 👋
  

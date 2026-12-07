@@ -57,13 +57,13 @@
  
  ## GitHub Statistics
  
- <p align="left">
-   <img src="https://github-readme-stats.vercel.app/api?username=shahidhasanrumon&show_icons=true&theme=radical" alt="GitHub Statistics" />
-   <br/>
-   <img src="https://github-readme-streak-stats.herokuapp.com?user=shahidhasanrumon&theme=radical" alt="GitHub Contribution Streak" />
-   <br/>
-   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidhasanrumon&layout=compact&theme=radical" alt="Most Used Languages" />
- </p>
+<p align="left">
+  <img src="./profile/stats.svg" alt="GitHub Statistics" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=shahidhasanrumon&theme=radical" alt="GitHub Contribution Streak" />
+  <br />
+  <img src="./profile/top-langs.svg" alt="Most Used Languages" />
+</p>
  
  ---
  
